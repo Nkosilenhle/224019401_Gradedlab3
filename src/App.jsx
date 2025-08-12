@@ -73,7 +73,7 @@ function App() {
             <div key={product.id} className="product-card">
               <img src={product.image} alt={product.title} />
               <h3>{product.title}</h3>
-              <p className="price">${product.price}</p>
+              <p className="price">ZAR{product.price}</p>
               <p className="desc">
                 {product.description.length > 100
                   ? product.description.slice(0, 100) + "..."
